@@ -1,0 +1,11 @@
+--- a/setup.py
++++ b/setup.py
+@@ -10,6 +10,8 @@
+     author="Soumya Vats",
+     license="MIT",
+     packages=setuptools.find_packages(),
++    python_requires=">=3.8",
++    install_requires=["pycryptodome"],
+     keywords='Paytm Checksum Python Signature Payment',
+     classifiers=[
+         "Development Status :: 4 - Beta",
